@@ -1,0 +1,17 @@
+body {
+    background-color: grey;
+	background-image: url(C:/Users/Admin/Downloads/download)
+}
+h1 {
+    color: white;
+	text-align: center;
+}
+p  {
+   font-family: verdana;
+   font-size:25px;
+}
+ul a {
+	color: yellow;
+	font-size:30px;
+	text-align:centre;
+}
